@@ -1,0 +1,13 @@
+{
+  "executable": "filmcraft.exe",
+  "buttons": {
+    "STOP_PLAY": "Space",
+    "IN": "I",
+    "OUT": "O",
+    "SPLIT": "Ctrl+K"
+  },
+  "jog": {
+    "forward": "Right",
+    "backward": "Left"
+  }
+}

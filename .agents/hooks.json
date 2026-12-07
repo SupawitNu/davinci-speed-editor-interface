@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "PreToolUse": [{ "hooks": [{ "type": "command", "command": "node scripts/project.mjs hook", "timeout": 10 }] }],
+    "PostToolUse": [{ "hooks": [{ "type": "command", "command": "node scripts/project.mjs hook", "timeout": 10 }] }],
+    "Stop": [{ "hooks": [{ "type": "command", "command": "node scripts/project.mjs hook", "timeout": 480 }] }]
+  }
+}
